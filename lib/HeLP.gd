@@ -48,7 +48,7 @@
 #!  the function will return <K>true</K> and <K>false</K> otherwise.
 #!  The possible partial augmentations for elements of order <M>k</M> 
 #!  and all its powers will also be stored in the list entry <K>HeLP_sol[k]</K>.<P/>
-#!  The prior computed partial augmentations in <K>HeLP_sol</K> will not be used and will be overwritten.
+#!  The previously computed partial augmentations in <K>HeLP_sol</K> will not be used and will be overwritten.
 #!  If you do not like the last fact, please use <Ref Func='HeLP_AllOrders'/>. 
 #! @Arguments OrdinaryCharacterTable|Group
 #! @Returns <K>true</K> if (ZC) can be solved using the given data, <K>false</K> otherwise
@@ -165,7 +165,7 @@ DeclareGlobalFunction( "HeLP_KP" );
 #! For a more detailed account see Sections <Ref Sect='Chapter_Extended_examples_Section_The_behavior_of_the_variable_HeLP_sol'/>,
 #! <Ref Sect='Chapter_Background_Section_Partial_augmentations_and_the_structure_of_HeLP_sol'/> and <Ref Func='HeLP_ChangeCharKeepSols'/>.
 #! In most situations, the user does not have to worry about this, the program will 
-#! take care of it as far as possible. <K>HeLP_settings</K> is a varaible which is used to store some settings on how linear inequalities are solved by the package.
+#! take care of it as far as possible. <K>HeLP_settings</K> is a variable which is used to store some settings on how linear inequalities are solved by the package.
 
 
 #! @Section Checks for specific orders 
@@ -214,11 +214,11 @@ DeclareGlobalFunction( "HeLP_WithGivenOrderAndPA" );
 #!  Calculates the admissible partial augmentations for elements of 
 #!  order <A>ord</A> using the given character table <A>CharacterTable</A>
 #!  and all Brauer tables that can be obtained from it. <A>CharacterTable</A> can be
-#!  an ordinary or a Brauer table.  In any case, then given table will be used first to
+#!  an ordinary or a Brauer table.  In any case, the given table will be used first to
 #!  obtain a finite number of solutions (if the characteristic does not divide <A>ord</A>, 
 #!  otherwise the ordinary table will be used), with the other tables only checks will be performed to
 #!  restrict the number of possible partial augmentations as much as possible.  If certain Brauer
-#!   tables are not avaialble, this will be printed if HeLP_Info is at least 1.
+#!   tables are not available, this will be printed if HeLP_Info is at least 1.
 #!  This function only uses the constraints of the HeLP method, but does not apply
 #!  the Wagner test <Ref Sect='Chapter_Background_Section_The_Wagner_test'/>.
 #!  If the constraints allow only a finite number of solutions, these lists will
@@ -235,11 +235,11 @@ DeclareGlobalFunction( "HeLP_WithGivenOrderAllTables" );
 #!  Calculates the admissible partial augmentations for elements of 
 #!  order <A>ord</A> using the given character table <A>CharacterTable</A>
 #!  and all other tables that can be obtained from it.  <A>CharacterTable</A> can be
-#!  an ordinary or a Brauer table.  In any case, then given table will be used first to
+#!  an ordinary or a Brauer table.  In any case, the given table will be used first to
 #!  obtain a finite number of solutions (if the characteristic does not divide <A>ord</A>, 
 #!  otherwise the ordinary table will be used), with the other tables only checks will be performed to
 #!  restrict the number of possible partial augmentations as much as possible.  If certain Brauer
-#!   tables are not avaialble, this will be printed if HeLP_Info is at least 1.
+#!   tables are not available, this will be printed if HeLP_Info is at least 1.
 #!  The function uses the partial augmentations for the powers <M>u^d</M> with <M>d</M>
 #!  divisors of <M>k</M> different from <M>1</M> and <M>k</M> given in <A>partaugs</A>.
 #!  Here, the <M>d</M>'s have to be in a descending order (i.e. the orders of the $u^d$'s
@@ -256,8 +256,8 @@ DeclareGlobalFunction( "HeLP_WithGivenOrderAndPAAllTables" );
 #! @Description
 #!  Calculates the admissible partial augmentations for elements of 
 #!  order <A>ord</A> using only the data given in the first argument.
-#!  The first argument is a list, which can contains as entries characters or pairs with first entry a character
-#!  and second entrie an integer or a mixture of these.
+#!  The first argument is a list, which can contain as entries characters or pairs with first entry a character
+#!  and second entry an integer or a mixture of these.
 #!  The first argument is understood as follows: If a character <M>\chi</M> is not given in a pair all
 #!  inequalities obtainable by this character are used. If it is given in a pair with the integer <M>m</M>
 #!  the inequalities obtainable from the multiplicity of <K>E(ord)</K> taken to the power <M>m</M>
@@ -300,7 +300,7 @@ DeclareGlobalFunction( "HeLP_WithGivenOrderAndPAAndSpecificSystem" );
 #!  This function only uses the constraints of the HeLP method, but does not apply
 #!  the Wagner test <Ref Sect='Chapter_Background_Section_The_Wagner_test'/>.
 #!  If these calculations allow an infinite number of solutions of elements of order $st$ the function returns 
-#!  <K>"infinite"</K>, otherwiese it returns the finite list of solutions for elements of order <M>s*t</M>.
+#!  <K>"infinite"</K>, otherwise it returns the finite list of solutions for elements of order <M>s*t</M>.
 #!  The first entry of every solution is a list of the partial augmentations of <M>u^s</M> and the second entry is a list of the 
 #!  "partial augmentations" for <M>u</M>: the first entry of this list is the sum of the partial augmentations 
 #!  on all classes of elements of order <A>s</A> and the other entries are the partial augmentations on the 
@@ -406,7 +406,7 @@ DeclareGlobalFunction( "HeLP_ChangeCharKeepSols" );
 #! @InsertChunk CCExample
 
 #! @Description
-#!  This function delets all the values calculated so far and resets the global variables <K>HeLP_CT</K> 
+#!  This function deletes all the values calculated so far and resets the global variables <K>HeLP_CT</K> 
 #!  and <K>HeLP_CT</K> to their initial value <K>[ [ [1] ] ]</K> and <K>CharacterTable(TrivialGroup())</K>
 #!  respectively.
 #! @Arguments
@@ -418,15 +418,15 @@ DeclareGlobalFunction( "HeLP_Reset" );
 
 #! HeLP uses currently three external programs (i.e. programs that are not part of the GAP-system):
 #! zsolve from 4ti2 and/or normaliz to solve the systems of linear inequalities and redund from lrslib to simplify the  
-#! inequlities before handing them over to the solver (HeLP can also be used without lrslib installed. In
-#! general it is recommanded to have lrslib installed, if 4ti2 is used as the solver). The following functions can be used to influence
-#! the behaviour of these external programms.
+#! inequalities before handing them over to the solver (HeLP can also be used without lrslib installed. In
+#! general it is recommended to have lrslib installed, if 4ti2 is used as the solver). The following functions can be used to influence
+#! the behaviour of these external programs.
 
 
 #! @Description
 #! This function can be used to change the solver used for the HeLP-system between 4ti2 and normaliz. 
 #! If the function is called without an argument it prints which solver is currently used.
-#! If the argument it is called with is one of the stings "4ti2" or "normaliz", then the solver used
+#! If the argument it is called with is one of the strings "4ti2" or "normaliz", then the solver used
 #! for future calculations is changed to the one given as argument in case this solver is found by the HeLP-package.
 #! If both solvers are found when the package is loaded normaliz is taken as default.
 #! @Arguments [string]
@@ -435,7 +435,7 @@ DeclareGlobalFunction("HeLP_Solver");
 
 #! @Description
 #!  This function determines whether HeLP uses 'redund' from the lrslib-package to remove redundant 
-#!  equations from the HeLP system.  If <A>bool</A> is <K>true</K> 'redund' will be used in all calculation that follow,
+#!  equations from the HeLP system.  If <A>bool</A> is <K>true</K> 'redund' will be used in all calculations that follow,
 #!  if it is <K>false</K>, 'redund' will not be used (which might take significantly longer).  
 #!  If 'redund' was not found by GAP a warning will be 
 #!  printed and the calculations will be performed without 'redund'.
@@ -477,7 +477,7 @@ DeclareGlobalFunction("HeLP_Vertices");
 #!  in <K>HeLP_sol[k]</K> or the optional third argument <K>list_paraugs</K>
 #!  fulfill the HeLP equations obtained from the characters in the first argument.
 #!  This function does not solve any inequalities, but only checks, if the
-#!  given partial augmentations fulfill them. It is for this reason often faster then
+#!  given partial augmentations fulfill them. It is for this reason often faster than
 #!  e.g. <Ref Func='HeLP_WithGivenOrder'/>.<P/>
 #!  If there is no third argument given, i.e. the augmentations from <K>HeLP_sol[k]</K> are used,
 #!  the result overwrites <K>HeLP_sol[k]</K>.
@@ -490,7 +490,7 @@ DeclareGlobalFunction( "HeLP_VerifySolution" );
 
 #! @Description
 #!  This function provides the same functionality as <Ref Func='HeLP_WithGivenOrder'/> but
-#!  instead of constructiong the corresponding system with all characters from the first argument
+#!  instead of constructing the corresponding system with all characters from the first argument
 #!  <A>CharacterTable|ListOfClassFunctions</A> it does it consecutively with larger sets of characters
 #!  from the argument until a finite list of solutions is found and then applies <Ref Func='HeLP_VerifySolution'/>
 #!  to these solutions with the entirety of the class functions in the first argument.<P/>
@@ -504,7 +504,7 @@ DeclareGlobalFunction( "HeLP_FindAndVerifySolution" );
 
 #! @Description
 #! This function provides the possible partial augmentations of the powers of units of a given order $n,$  
-#! if the partial augmentations if units of order $n/p$ have been already computed for all primes $p$ 
+#! if the partial augmentations of units of order $n/p$ have been already computed for all primes $p$ 
 #! dividing $n.$ The possibilities are sorted in the same way as, if the order $n$ is checked with any other 
 #! function like e.g. <Ref Func='HeLP_WithGivenOrder'/> or <Ref Func='HeLP_ZC'/>. Thus, if the InfoLevel is 
 #! high enough and one obtains that the computation of some possibility is taking too long, one can check it 
@@ -624,7 +624,7 @@ DeclareGlobalFunction( "HeLP_UnitSatisfiesKP" );
 #!   * if $G$ is nilpotent
 #!   * if $G$ has a normal Sylow subgroup with abelian complement,
 #!   * if $G$ is cyclic-by-abelian
-#!   * if it is of the form $X \rtimes A$, where $X$ and $A$ are abelian and $A$ is of prime order $p$ such that $p$ is smaller then any prime divisor of the order of $X$
+#!   * if it is of the form $X \rtimes A$, where $X$ and $A$ are abelian and $A$ is of prime order $p$ such that $p$ is smaller than any prime divisor of the order of $X$
 #!   * or if the order of $G$ is smaller than $144$.
 #!  <P/>
 #!  

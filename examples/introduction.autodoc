@@ -14,7 +14,7 @@
  see the documentation of that package for details.
  For more information on 4ti2 and to download it, please visit
  <URL Text="4ti2.github.io">https://4ti2.github.io</URL>. 
- To interact with these external software the package makes use of the
+ To interact with this external software the package makes use of the
  4ti2-Interface and normaliz-Interface written by S. Gutsche, C. Söger and M. Horn. 
  The 4ti2-Interface in turn uses the package IO, that needs a C-part to be compiled;
  see the readme-file or the documentation of the IO-package for details.

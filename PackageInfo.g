@@ -122,7 +122,7 @@ AutoDoc := rec(
                     "The authors are grateful to Sebastian Gutsche, Christof Söger and Max Horn for endowing GAP\n",
                     "with a 4ti2-Interface and a normaliz-Interface.\n",
                     "We also would like to thank Gutsche and Söger for many very helpful discussions.\n",
-                    "We also want to give credits to the developers of the softwares 4ti2 and normaliz.\n",
+                    "We also want to give credits to the developers of the software 4ti2 and normaliz.\n",
                     "Thanks go to David Avis for writing lrslib and answering our questions about it.\n",
                     "We moreover thank Wolfgang Kimmerle for introducing us to the beautiful world of group rings.\n",
                     "The development of this package was partially supported by the Research Foundation Flanders \n",

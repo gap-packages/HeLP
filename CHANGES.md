@@ -1,10 +1,10 @@
 ## 4.2 (unreleased)
 
-* The lrs package had major changes in version one, so that redund was producing errors when newer version of lrs were used. This is now fixed by changing the correponding lines in HeLP_UseRedund
+* The lrs package had major changes in version one, so that redund was producing errors when newer versions of lrs were used. This is now fixed by changing the corresponding lines in HeLP_UseRedund
 
 ## 4.1 (2026-01-09)
 
-* When NormalizInterface or 4ti2 is not available, the functions which use them are now not loaded. This is achieved by restucturing the files in /lib and using Extensions in PackageInfo.g. In particular, solving a system is now divided into two functions, one for normaliz and one for 4ti2, each of which has its own file which is only loaded if the corresponding interface package can be loaded by GAP. Accordingly adjustements have been made to the needed package versions, the GAP versiona and in the manual.
+* When NormalizInterface or 4ti2 is not available, the functions which use them are now not loaded. This is achieved by restructuring the files in /lib and using Extensions in PackageInfo.g. In particular, solving a system is now divided into two functions, one for normaliz and one for 4ti2, each of which has its own file which is only loaded if the corresponding interface package can be loaded by GAP. Accordingly adjustments have been made to the needed package versions, the GAP version and in the manual.
 * To resolve issues of failing tests and loading errors IO and CTblLib are now required
 * Test files adjusted to new structure and extended. Also by requiring new version of CTblLib an error which came up during testing is resolved.
 * Corrected mistake in HeLP_WithGivenOrderAllTables which appeared in version 4.0
@@ -14,12 +14,12 @@
 
 * Two new global functions: HeLP_SP and HeLP_KP to study the Spectrum Problem and the Kimmerle Problem and their companion functions HeLP_AllOrdersSP and HeLP_AllOrdersKP
 * More theoretical results are taken into account when the system to solve is generated, namely more partial augmentations are assumed to be 0 a priori. This includes three results: Berman-Higman (in the general form that the coefficient at a central element is 0, if the unit is not that element), Hertweck's Proposition 2 from [Hertweck08] (if a unit u has smaller order modulo a normal p-subgroup, elements with non-zero partial augmentations must have same p-power order as u) and Hertweck's p-adic criterion (units which map to 1 modulo a normal p-subgroup are p-adically conjugate to elements in G and hence the p-part of any element with non-zero partial augmentation is unique up to conjugacy in G)
-* Three new minor global functions: HeLP_UnitSatisfiesKP to check manually for KP and given partial augmentaion; HeLP_IsOneModuloN to see if a unit is mapped to the identity modulo a normal subgroup N; HeLP_ForgetUnderlyingGroup to obtain same table without group structure. This way the new theoretical restictions do not apply and one can obtain the results as in older versions
+* Three new minor global functions: HeLP_UnitSatisfiesKP to check manually for KP and given partial augmentation; HeLP_IsOneModuloN to see if a unit is mapped to the identity modulo a normal subgroup N; HeLP_ForgetUnderlyingGroup to obtain same table without group structure. This way the new theoretical restrictions do not apply and one can obtain the results as in older versions
 
 Minor chnages:
-* Noted that mistankenly the manual was shortened in version 3.3, reversed
+* Noted that mistakenly the manual was shortened in version 3.3, reversed
 * Removed formal dependencies on other packages such as solvers
-* HeLP_Solver changed to allow more flexibility for the user. 4ti2 or Normaliz is not longer necessary to set the option
+* HeLP_Solver changed to allow more flexibility for the user. 4ti2 or Normaliz is no longer necessary to set the option
 
 ## 3.4 (2018-11-20)
 
@@ -59,7 +59,7 @@ Minor chnages:
 
 * HeLP_WithGivenOrder always returns a value (in the case there are infinitely many solutions, the function returns "infinite", in case the function can't be applied -- the characteristic of the Brauer table divides the order or s-constant characters can't be used -- the function returns "non-admissible")
 
-* Functionality of the Wagner-Test essentialy improved.
+* Functionality of the Wagner-Test essentially improved.
 
 * New function "HeLP_WithGivenOrderAndPAAndSpecificSystem"
 
@@ -73,7 +73,7 @@ Minor chnages:
 
 * Bug in HeLP_VerifySolution and related functions fixed (when checking for elements of order k the global factor 1/k was missing)
 
-* New function 'HeLP_PossiblePartialAugmentationsOfPowers' to calculate the possibel partial augmentations for the powers
+* New function 'HeLP_PossiblePartialAugmentationsOfPowers' to calculate the possible partial augmentations for the powers
 
 
 
