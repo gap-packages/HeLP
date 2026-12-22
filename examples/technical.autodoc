@@ -6,7 +6,7 @@
 #! by following the instructions on the Download-page. Make sure to also install all packages needed to run HeLP. Then just start GAP and type
 #! <K>LoadPackage("HeLP");</K>. <P/>
 
-#! Here is a checklist what to do, if the package does not work or you also want to use the solver 4ti2:
+#! Here is a checklist of what to do, if the package does not work or you also want to use the solver 4ti2:
 #! * Make sure you have sufficiently new versions of the following software: 
 #!   - <URL Text="GAP">https://www.gap-system.org/</URL> (at least 4.13)
 #!   - the GAP-package <URL Text="CTblLib">https://www.math.rwth-aachen.de/~Thomas.Breuer/ctbllib/</URL> (at least 1.2.2)
@@ -19,7 +19,7 @@
 #!  <K>LoadPackage("[name]");</K> after starting GAP, where <K>[name]</K> is the name of the package.
 #!   The IO and CTblLib are strictly necessary for the package to load. 4ti2 and/or normaliz are needed for full functionality, but some useful functions also work without them.
 #! * The IO-package needs a C-part to be compiled. To see if this has already been done on your system, you can enter
-#!   <K>LoadPackage("IO");</K> after starting GAP. If the result is <K>fail</K> and the package is contained in the pkg-folder, than most likely the C-part is not yet compiled.
+#!   <K>LoadPackage("IO");</K> after starting GAP. If the result is <K>fail</K> and the package is contained in the pkg-folder, then most likely the C-part is not yet compiled.
 #!   For information on installation and in particular on how to compile the C-part, see the
 #!   <URL Text="manual">https://gap-packages.github.io/io/doc/chap0.html</URL> (in particular Chapter 2) or the README-file of that package.<P/>
 #! * The installation of normaliz is possible via the GAP-package <URL Text="NormalizInterface">https://gap-packages.github.io/NormalizInterface//</URL> (at least 0.9.6).

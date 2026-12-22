@@ -4,7 +4,7 @@
 #!  precision.
 #!  For example, determining the partial augmentations for units of order $14$ for
 #!  <K>SmallGroup(392, 30)</K> involves very long calculations (when called with redund and precision 32)
-#!  or cause errors (when called without redund and precision 32).  However, the following works in a 
+#!  or causes errors (when called without redund and precision 32).  However, the following works in a 
 #!  reasonable time.
 #! @BeginExample
 C := CharacterTable(SmallGroup(392,30));
@@ -35,7 +35,7 @@ HeLP_Change4ti2Precision("64");
 HeLP_ZC(C);
 #! true
 #! @EndExample
-#! The reproducibility of the above example depends on the versions of the progrmas involved and probably also your machine.
+#! The reproducibility of the above example depends on the versions of the programs involved and probably also your machine.
 #! @EndChunk
 
 HeLP_UseRedund(true);

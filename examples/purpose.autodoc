@@ -17,7 +17,7 @@ For a more detailed exposition see <Cite Key="BaMaHeLPArticle"/>.
  <M>\mathbb{Q}G</M> ("rationally conjugate") to an element of <M>G</M>, see
  <Cite Key="Zas"/> or <Cite Key="SehgalBook2"/>, Section 37.  This is the first 
  of his three famous conjectures about integral group rings and the
- only one which is was open when the first versions of this package appeared, hence it is referred to as
+ only one which was open when the first versions of this package appeared, hence it is referred to as
  the Zassenhaus Conjecture (ZC).  This conjecture asserts that the
  torsion part of the units of <M>\mathbb{Z}G</M> is as far
  determined by <M>G</M> as possible. <P/>
@@ -26,7 +26,7 @@ For a more detailed exposition see <Cite Key="BaMaHeLPArticle"/>.
 
  Considering the difficulty of the Zassenhaus Conjecture W. Kimmerle raised the
  question, whether the Prime Graph of the normalized units of 
- <M>\mathbb{Z}G</M> coincides with that one of <M>G</M> 
+ <M>\mathbb{Z}G</M> coincides with that of <M>G</M> 
  (cf. <Cite Key="Ari"/> Problem 21).  This is the
  so called Prime Graph Question (PQ).  The prime graph of a group is the
  loop-free, undirected graph having as vertices those primes <M>p</M>, for which there
@@ -67,7 +67,7 @@ For a more detailed exposition see <Cite Key="BaMaHeLPArticle"/>.
  
  Let <M>u</M> be a torsion element in <M>\mathrm{V}(\mathbb{Z}G)</M>. By results of G. Higman, S.D. Berman and M. Hertweck the following is known for the partial augmentations of $u$: <P/>
  **Theorem:** (<Cite Key="SehgalBook2"/>, Proposition (1.4); <Cite Key="HertweckBrauer"/>, Theorem 2.3) 
- $\varepsilon_1(u) = 0$ if $u \not= 1$ and $\varepsilon_x(u) = 0$ if the order of $x$ does not divides the order of $u$.
+ $\varepsilon_1(u) = 0$ if $u \not= 1$ and $\varepsilon_x(u) = 0$ if the order of $x$ does not divide the order of $u$.
  <P/>
  Partial  augmentations are connected to (ZC) and (PQ) via the following result, which 
  is due to Z. Marciniak, J. Ritter, S. Sehgal and A. Weiss
@@ -110,10 +110,10 @@ For a more detailed exposition see <Cite Key="BaMaHeLPArticle"/>.
 
  It is clear the Prime Graph Question or Spectrum Problem can be studied using the HeLP-method (if no possible partial augmentations exist
  for a given order neither does a unit of that order) and the possibility to do this for the Zassenhaus Conjecture is 
- given via the above theorem of Marciniak-Ritter-Sehgal-Weiss. For the Kimmerle Problem a somehow similar result states
+ given via the above theorem of Marciniak-Ritter-Sehgal-Weiss. For the Kimmerle Problem a somewhat similar result states
  that a unit $u \in \mathrm{V}(\mathbb{Z}G)$ of order $k$ is conjugate in $\mathbb{Q}H$, for $H$ some group containing $G$, to a trivial
  unit if and only if the sum of the coefficients of $u$ at elements of order $k$ equals $1$ and the sum of coefficients of elements
- of order $m$ equals $0$ for any $m \neq k$ <Cite Key="MargolisDelRioPAP"/>, Proposition 2.1. This shows that the Kimmerle Problem is in fact equvivalent to an earlier
+ of order $m$ equals $0$ for any $m \neq k$ <Cite Key="MargolisDelRioPAP"/>, Proposition 2.1. This shows that the Kimmerle Problem is in fact equivalent to an earlier
  question of A. Bovdi and hence results on Bovdi's Problem can also be applied.<P/>
 
  For more details on when the variable <K>HeLP_sol</K> is modified or reset and how to influence this behavior see Section <Ref Sect='Chapter_Extended_examples_Section_The_behavior_of_the_variable_HeLP_sol'/> and <Ref Func='HeLP_ChangeCharKeepSols'/>.
@@ -138,7 +138,7 @@ For a more detailed exposition see <Cite Key="BaMaHeLPArticle"/>.
  Again, as this multiplicity is a non-negative integer, we have the constraints $$\mu_l(u,\varphi) \in \mathbb{Z}_{\geq 0}$$
  for all Brauer characters $\varphi$ and all $l$. 
 <P/>
- These equations allow to build a system of integral inequalities for the partial augmentations of $u$.
+ These equations allow one to build a system of integral inequalities for the partial augmentations of $u$.
  Solving these inequalities is exactly what the HeLP method does to obtain restrictions on the possible
  values of the partial augmentations of $u$. Note that some of the $\varepsilon_x(u)$ are a priori zero by the results in the above sections. <P/>
  For $p$-solvable groups representations over fields of characteristic $p$ can not give any
@@ -147,9 +147,9 @@ For a more detailed exposition see <Cite Key="BaMaHeLPArticle"/>.
 
 @Section The Wagner test
 
- We also included a result motivated by a theorem R. Wagner proved 1995 in his Diplomarbeit <Cite Key="Wa"/>. 
+ We also included a result motivated by a theorem R. Wagner proved in 1995 in his Diplomarbeit <Cite Key="Wa"/>. 
  This result gives a further restriction on the partial augmentations
- of torsion units. Though the results was actually available before Wagner's work, cf. <Cite Key="BovdiHertweck"/> Remark 6, we named the test
+ of torsion units. Though the result was actually available before Wagner's work, cf. <Cite Key="BovdiHertweck"/> Remark 6, we named the test
  after him, since he was the first to use the HeLP-method on a computer.
  We included it into the functions <Ref Func='HeLP_ZC'/>, <Ref Func='HeLP_PQ'/>, <Ref Func='HeLP_SP'/>, <Ref Func='HeLP_KP'/> 
  <Ref Func='HeLP_AllOrders'/>, <Ref Func='HeLP_AllOrdersPQ'/> and <Ref Func='HeLP_WagnerTest'/> and call it "Wagner test". <P/>
@@ -163,21 +163,21 @@ For a more detailed exposition see <Cite Key="BaMaHeLPArticle"/>.
  
 @Section s-constant characters
 
-If one is interested in units of mixed order $s*t$ for two primes $s$ and $t$ (e.g. if one studies the Prime Graph Question) an idea to make the HeLP method more efficient was introduced by V. Bovdi and O. Konovalov in <Cite Key="BKHS"/>, page 4. Assume one has several conjugacy classes of elements of order $s$, and a character taking the same value on all of these classes. Then the coefficient of every of these conjugacy classes in the system of inequalities of this character, which is obtained via the HeLP method, is the same. Also the constant terms of the inequalities do not depend on the partial augmentations of elements of order $s$. Thus for such characters one can reduce the number of variables in the inequalities by replacing all the partial augmentations on classes of elements of order $s$ by their sum. To obtain the formulas for the multiplicities of the HeLP method one does not need the partial augmentations of elements of order $s$. Characters having the above property are called $s$-constant. In this way the existence of elements of order $s*t$ can be excluded in a quite efficient way without doing calculations for elements of order $s$. <P/>
+If one is interested in units of mixed order $s*t$ for two primes $s$ and $t$ (e.g. if one studies the Prime Graph Question) an idea to make the HeLP method more efficient was introduced by V. Bovdi and O. Konovalov in <Cite Key="BKHS"/>, page 4. Assume one has several conjugacy classes of elements of order $s$, and a character taking the same value on all of these classes. Then the coefficient of every one of these conjugacy classes in the system of inequalities of this character, which is obtained via the HeLP method, is the same. Also the constant terms of the inequalities do not depend on the partial augmentations of elements of order $s$. Thus for such characters one can reduce the number of variables in the inequalities by replacing all the partial augmentations on classes of elements of order $s$ by their sum. To obtain the formulas for the multiplicities of the HeLP method one does not need the partial augmentations of elements of order $s$. Characters having the above property are called $s$-constant. In this way the existence of elements of order $s*t$ can be excluded in a quite efficient way without doing calculations for elements of order $s$. <P/>
 There is also the concept of $(s,t)$-constant characters, being constant on both, the conjugacy classes of elements of order $s$ and on the conjugacy classes of elements of order $t$. The implementation of this is however not yet part of this package.
 
 
 @Section Known results about the Zassenhaus Conjecture and the Prime Graph Question
  
-At the moment as this documentation was written, to the best of our knowledge, the following results were available for the Zassenhaus Conjecture and the Prime Graph Question: <P/>
+At the moment this documentation was written, to the best of our knowledge, the following results were available for the Zassenhaus Conjecture and the Prime Graph Question: <P/>
 For the Zassenhaus Conjecture only the following reduction is available: <P/><P/>
 **Theorem:** Assume the Zassenhaus Conjecture holds for a group $G$. Then (ZC) holds for $G \times C_2$ <Cite Key="HoefertKimmerle"/>, Corollary 3.3, and $G \times \Pi$, where $\Pi$ denotes a nilpotent group of order prime to the order of $G$ <Cite Key="HertweckEdinb"/>, Proposition 8.1.<P/> It is also known to go over to other types of direct products under certain conditions <Cite Key="BachleKimmerleSerrano"/>.
-With this reductions in mind the Zassenhaus Conjecture is known for:
+With these reductions in mind the Zassenhaus Conjecture is known for:
 * Nilpotent groups <Cite Key="Weiss91"/>,
 * Cyclic-By-Abelian groups <Cite Key="CyclicByAbelian"/> and some other special cyclic-by-nilpotent groups <Cite Key="CaicedoDelRio20"/>,
 * Groups containing a normal Sylow subgroup with abelian complement <Cite Key="HertweckColloq"/>,
 * Frobenius groups whose order is divisible by at most two different primes <Cite Key="JuriaansMilies"/>,
-* Groups $X \rtimes A$, where $X$ and $A$ are abelian and $A$ is of prime order $p$ such that $p$ is smaller then any prime divisor of the order of $X$ <Cite Key="MRSW"/>,
+* Groups $X \rtimes A$, where $X$ and $A$ are abelian and $A$ is of prime order $p$ such that $p$ is smaller than any prime divisor of the order of $X$ <Cite Key="MRSW"/>,
 * All groups of order up to 143 <Cite Key="BaHeKoMaSi"/>, 
 * The non-abelian simple groups $A_5$ <Cite Key="LP"/>, $A_6 \simeq PSL(2,9)$ <Cite Key="HerA6"/>, $PSL(2,7)$, $PSL(2,11)$, $PSL(2,13)$ <Cite Key="HertweckBrauer"/>, $PSL(2,8)$, $PSL(2,17)$ <Cite Key="KonovalovKimmiStAndrews"/>, <Cite Key="Gildea"/>, $PSL(2,19)$, $PSL(2,23)$ <Cite Key="BaMaM10"/>, $PSL(2,25)$, $PSL(2,31)$, $PSL(2,32)$ <Cite Key="BaMa4prII"/> and some extensions of these groups. Also for all $PSL(2,p)$ where $p$ is a fermat or a Mersenne prime <Cite Key="FermatMersenne"/>, and $PSL(2,p)$ and $PSL(2,p^2)$ if $p \pm 1$ or $p^2 \pm 1$ is 4 multiplied by a prime <Cite Key="EiseleMargolisDefect1"/>,
 * For special linear groups $SL(2,p)$ and $SL(2,p^2)$ for $p$ a prime <Cite Key="delRioSerrano19"/>.
